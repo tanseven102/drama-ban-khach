@@ -1,0 +1,47 @@
+==========================================================
+  Drama — DỰNG VIDEO DRAMA KỂ CHUYỆN BẰNG CLAUDE
+  (khuôn edit drama, 4 kiểu S1→S4 xoay vòng)
+==========================================================
+
+CẦN CÓ
+  1. Máy Windows 10/11 (RAM 16GB trở lên là chạy êm).
+  2. Claude: Claude Code hoặc Claude Desktop (tài khoản Claude Pro/Max).
+  3. Khoá giọng đọc tanseven.com   -> tanseven.com > Tài khoản > Khoá API (dạng tsv_...)
+  4. Khoá ai33.pro                 -> dùng để tạo tiếng động + nhạc nền (tạo 1 lần, dùng mãi)
+
+CÀI (3 bước)
+  1. Giải nén file zip vào 1 thư mục, ví dụ  C:\Drama
+     (Windows báo "virus" là báo nhầm do phần mềm chưa mua chữ ký số — xem mục cuối.)
+  2. Bấm đúp  Drama.exe  -> mở cửa sổ app Drama (lần đầu tự vào tab Cài đặt).
+  3. Tab Cài đặt: dán khoá tanseven.com + khoá ai33, gõ tên kênh, chọn logo kênh, bấm LƯU CÀI ĐẶT.
+     Bấm "Tạo bộ âm thanh" (5–10 phút, chỉ 1 lần).
+
+NỐI CLAUDE (1 lần)
+  Tab "Nối Claude" -> bấm "Tự nối Claude Code" (máy đã cài Claude Code).
+  Dùng Claude Desktop: Cài đặt > Connectors > Add custom connector > URL:  http://127.0.0.1:8766/mcp
+
+LÀM VIDEO
+  Tab "Tạo video":
+    01 Đề tài    — người / vụ việc muốn làm
+    02 Kiểu      — Tự xoay vòng S1→S4 (khuyên dùng) · chọn S1/S2/S3/S4 · hoặc THEO KIỂU ĐỐI THỦ (dán link video đối thủ)
+    03 Thời gian — số phút video (máy tự tính số chữ lời đọc) + chọn giọng
+  Bấm GIAO VIỆC CHO CLAUDE -> app chép sẵn 1 câu -> mở Claude, dán (Ctrl+V), Enter.
+  Claude tự: tìm tư liệu -> gom ảnh -> viết lời -> phân cảnh -> đọc giọng -> dựng -> vẽ bìa -> viết SEO.
+  Giữ cửa sổ Drama MỞ trong lúc Claude làm. Theo dõi ở tab Video.
+  Video, bìa, SEO nằm ở:  Documents\Drama\video\<tên video>\
+  Lần dựng đầu tiên máy tải thêm mô hình nghe giọng (~500MB), các lần sau nhanh hơn.
+  App KHÔNG tự đăng YouTube — bạn xem lại rồi tự đăng.
+
+CẬP NHẬT
+  Nút ⟳ UPDATE góc trên phải — có bản mới nút chuyển đỏ, bấm là tự tải + cài, video và cài đặt giữ nguyên.
+
+LƯU Ý PHÁP LÝ
+  Người chưa bị cơ quan chức năng kết luận thì video chỉ được nói ở dạng câu hỏi / "chưa có thông báo chính thức".
+  Claude đã được dặn luật này — bạn vẫn nên xem lại lời trước khi đăng.
+
+----------------------------------------------------------
+ MÁY BÁO "VIRUS" KHI GIẢI NÉN?
+----------------------------------------------------------
+ Đây là Windows báo nhầm (phần mềm viết bằng Python đóng gói thành exe, chưa mua chữ ký số).
+ Cách xử lý: Bảo mật Windows > Bảo vệ khỏi vi-rút và mối đe doạ > Quản lý cài đặt >
+ Loại trừ > Thêm mục loại trừ > Thư mục > chọn C:\Drama  -> rồi giải nén lại vào đúng thư mục đó.
